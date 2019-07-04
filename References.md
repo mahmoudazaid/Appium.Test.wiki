@@ -1,0 +1,1 @@
+[ToolSQA](https://www.toolsqa.com/mobile-automation/appium/appium-a-cross-platform-mobile-automation-tool/)
