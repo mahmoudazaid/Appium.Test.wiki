@@ -1,5 +1,6 @@
 ## What is Appium?
 * Appium is an open-source tool for automating native, mobile web, and hybrid applications on iOS mobile, Android mobile, and Windows desktop platforms. 
+* Appium is an HTTP server that creates and handles WebDriver sessions
 
 ## What are the types of Mobile apps?
 ### Native apps:
