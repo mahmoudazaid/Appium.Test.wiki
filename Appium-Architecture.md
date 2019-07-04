@@ -1,1 +1,1 @@
-t
+Appium is an HTTP server written in node.js which creates and handles multiple WebDriver sessions for different platforms like iOS and Android.
