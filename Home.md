@@ -1,6 +1,6 @@
 In this Wiki, we will try to understand Mobile Automation by using Appium to help us in testing purposes. and you can check the code for Mobile automation testing
 
-
+# Table of Content
 ## Appium Mobile Automation
 * [Introduction](https://github.com/mahmoudazaid/Appium.Test/wiki/Introduction)
 * [Appium Philosophy](https://github.com/mahmoudazaid/Appium.Test/wiki/Appium-Philosophy)
@@ -9,4 +9,3 @@ In this Wiki, we will try to understand Mobile Automation by using Appium to hel
 ## Automation Framework
 ## Referances
 [References](https://github.com/mahmoudazaid/Appium.Test/wiki/References)
-# Table of Content
