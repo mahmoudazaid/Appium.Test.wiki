@@ -4,5 +4,6 @@
 * [Appium Concepts](https://github.com/mahmoudazaid/Appium.Test/wiki/Appium-Concepts)
 * [Appium Architecture](https://github.com/mahmoudazaid/Appium.Test/wiki/Appium-Architecture)
 ## Automation Framework
+* [Appium Installation](https://github.com/mahmoudazaid/Appium.Test/wiki/Appium-Installation)
 ## Referances
 [References](https://github.com/mahmoudazaid/Appium.Test/wiki/References)
