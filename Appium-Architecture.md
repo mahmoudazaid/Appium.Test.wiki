@@ -2,6 +2,13 @@
 
 * Appium starts a “test case” on the device that spawns a server and listens for proxies commands from the main Appium server. 
 
+## Vendor-Provided Frameworks we use are:
+1. iOS 9.3 and above: Apple's XCUITest
+2. iOS 9.3 and lower: Apple's UIAutomation
+3. Android 4.2+: Google's UiAutomator/UiAutomator2
+4. Android 2.3+: Google's Instrumentation. (Instrumentation support is provided by bundling a separate project, Selendroid)
+5. Windows: Microsoft's WinAppDriver
+
 ## How Appium works in iOS?
 1. Picks a command from the code like (Element.click) and sends it in form of JSON via an HTTP request to the Appium server. 
 2. Appium server sends this command to the Instruments command server.
