@@ -5,5 +5,7 @@
 * [Appium Architecture](https://github.com/mahmoudazaid/Appium.Test/wiki/Appium-Architecture)
 ## Automation Framework
 * [Appium Installation](https://github.com/mahmoudazaid/Appium.Test/wiki/Appium-Installation)
+* Install Java JDK
+* Setup Java Environment Variable
 ## Referances
 [References](https://github.com/mahmoudazaid/Appium.Test/wiki/References)
