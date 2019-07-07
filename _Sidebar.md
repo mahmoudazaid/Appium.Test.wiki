@@ -9,5 +9,6 @@
 * [Setup Java Environment Variable](https://github.com/mahmoudazaid/Appium.Test/wiki/Setup-Java-Environment-Variable)
 * [Install Android SDK ](https://github.com/mahmoudazaid/Appium.Test/wiki/Install-Android-SDK)
 * [Install Android SDK Packages](https://github.com/mahmoudazaid/Appium.Test/wiki/Install-Android-SDK-Packages)
+* [Setup Android Environment Variable](https://github.com/mahmoudazaid/Appium.Test/wiki/Set-up-Android-Environment-Variable)
 ## Referances
 [References](https://github.com/mahmoudazaid/Appium.Test/wiki/References)
