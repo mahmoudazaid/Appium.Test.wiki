@@ -13,5 +13,5 @@ After we installed the JDK we need to set up the Java environment variable for w
 ![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/Java_Environment_Path_6.png)
 #### 7. Click New and enter in the editor `%JAVA_HOME%\bin` or `C:Program Files\Java\jdk-12.0.1\bin`. <br/>
 ![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/Java_Environment_Path_7.png)
-#### 8. Now go to _**Start**_ and type _**cmd**_in the _**Run**_ and hit _**Enter**_. It will launch the Command Prompt. Type ‘java -version‘, it will display the following information.
+#### 8. Now go to _**Start**_ and type _**cmd**_ in the _**Run**_ and hit _**Enter**_. It will launch the Command Prompt. Type `java -version`, it will display the following information.
 ![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/Java_Environment_Path_8.png)
