@@ -8,7 +8,6 @@
 * [Install Java JDK](https://github.com/mahmoudazaid/Appium.Test/wiki/Install-Java-JDK)
 * [Setup Java Environment Variable](https://github.com/mahmoudazaid/Appium.Test/wiki/Setup-Java-Environment-Variable)
 * [Install Android SDK ](https://github.com/mahmoudazaid/Appium.Test/wiki/Install-Android-SDK)
-* [Install Android SDK Packages](https://github.com/mahmoudazaid/Appium.Test/wiki/Install-Android-SDK-Packages)
 * [Setup Android Environment Variable](https://github.com/mahmoudazaid/Appium.Test/wiki/Set-up-Android-Environment-Variable)
 * [Download and Install NodeJs](https://github.com/mahmoudazaid/Appium.Test/wiki/Download-and-Install-NodeJs)
 * [Install Appium](https://github.com/mahmoudazaid/Appium.Test/wiki/Install-Appium)
