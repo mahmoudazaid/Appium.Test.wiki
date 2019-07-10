@@ -7,7 +7,7 @@ but before we are beginning we need to understand the system [_**Requirements**_
 ![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/Android_SDK_Installation_2.png)
 #### 4. Double click the installer, click _Run_. <br/>
 ![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/Android_SDK_Installation_3.png)
-#### 5.  Click the _Next _ button to continue the installation. <br/>
+#### 5.  Click the _Next_ button to continue the installation. <br/>
 ![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/Android_SDK_Installation_4.png)
 #### 6. click _Next_.<br/>
 ![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/Android_SDK_Installation_5.png)
