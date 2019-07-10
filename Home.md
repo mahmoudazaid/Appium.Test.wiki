@@ -6,6 +6,14 @@ In this Wiki, we will try to understand Mobile Automation by using Appium to hel
 * [Appium Philosophy](https://github.com/mahmoudazaid/Appium.Test/wiki/Appium-Philosophy)
 * [Appium Concepts](https://github.com/mahmoudazaid/Appium.Test/wiki/Appium-Concepts)
 * [Appium Architecture](https://github.com/mahmoudazaid/Appium.Test/wiki/Appium-Architecture)
-## Automation Framework
+## Appium Prerequisites
+* [Appium Installation](https://github.com/mahmoudazaid/Appium.Test/wiki/Appium-Installation)
+* [Install Java JDK](https://github.com/mahmoudazaid/Appium.Test/wiki/Install-Java-JDK)
+* [Setup Java Environment Variable](https://github.com/mahmoudazaid/Appium.Test/wiki/Setup-Java-Environment-Variable)
+* [Install Android SDK ](https://github.com/mahmoudazaid/Appium.Test/wiki/Install-Android-SDK)
+* [Install Android SDK Packages](https://github.com/mahmoudazaid/Appium.Test/wiki/Install-Android-SDK-Packages)
+* [Setup Android Environment Variable](https://github.com/mahmoudazaid/Appium.Test/wiki/Set-up-Android-Environment-Variable)
+* [Download and Install NodeJs](https://github.com/mahmoudazaid/Appium.Test/wiki/Download-and-Install-NodeJs)
+* [Install Appium](https://github.com/mahmoudazaid/Appium.Test/wiki/Install-Appium)
 ## Referances
 [References](https://github.com/mahmoudazaid/Appium.Test/wiki/References)
