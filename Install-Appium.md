@@ -7,5 +7,5 @@
 ![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/Appium_Installation_3.png)
 #### 4. Click _Install_ to start installation
 ![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/Appium_Installation_4.png)
-### 5. After installation done click _Finish_
+#### 5. After installation done click _Finish_
 ![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/Appium_Installation_5.png)
