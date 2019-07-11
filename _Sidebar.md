@@ -12,9 +12,9 @@
 * [Download and Install NodeJs](https://github.com/mahmoudazaid/Appium.Test/wiki/Download-and-Install-NodeJs)
 * [Install Appium](https://github.com/mahmoudazaid/Appium.Test/wiki/Install-Appium)
 ## Setup Appium for Android
-[Android Versions and API Levels](https://github.com/mahmoudazaid/Appium.Test/wiki/Android-Versions-and-API-Levels)
-[Install Android SDK Packages](https://github.com/mahmoudazaid/Appium.Test/wiki/Install-Android-SDK-Packages)
-[Create AVD](https://github.com/mahmoudazaid/Appium.Test/wiki/Setup-AVD)
+* [Android Versions and API Levels](https://github.com/mahmoudazaid/Appium.Test/wiki/Android-Versions-and-API-Levels)
+* [Install Android SDK Packages](https://github.com/mahmoudazaid/Appium.Test/wiki/Install-Android-SDK-Packages)
+* [Create AVD](https://github.com/mahmoudazaid/Appium.Test/wiki/Setup-AVD)
 ## Automation Framework
 
 ## Referances
