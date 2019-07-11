@@ -11,7 +11,7 @@
 * [Setup Android Environment Variable](https://github.com/mahmoudazaid/Appium.Test/wiki/Set-up-Android-Environment-Variable)
 * [Download and Install NodeJs](https://github.com/mahmoudazaid/Appium.Test/wiki/Download-and-Install-NodeJs)
 * [Install Appium](https://github.com/mahmoudazaid/Appium.Test/wiki/Install-Appium)
-## Getting Started
+## Setup Appium for Android
 [Android Versions and API Levels](https://github.com/mahmoudazaid/Appium.Test/wiki/Android-Versions-and-API-Levels)
 ## Automation Framework
 
