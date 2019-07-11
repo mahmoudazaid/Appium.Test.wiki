@@ -16,3 +16,5 @@ https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/Android_Environme
 ![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/Android_Environment_Path_7.png)
 #### 8. Click New and enter in the editor `%ANDROID_HONE%\platform-tools` or `C:\Users\mabuzaid\AppData\Local\Android\Sdk\platform-tools`. <br/>
 ![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/Android_Environment_Path_8.png)
+#### 9. Click New and enter in the editor `%ANDROID_HONE%\tools\bin` or `C:\Users\mabuzaid\AppData\Local\Android\Sdk\tools\bin`. <br/>
+![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/Android_Environment_Path_9.png)
