@@ -24,5 +24,8 @@ We need a virtual device to run our tests, in this lesson we will Setup the firs
 ## If your BIOS VT-x is disabled then you need to enable it
 #### 1. Restart your machine and enter to BIOS by clicking _F8_ or _ESC_
 #### 2. Enter to BIOS> Advanced> Enable `Virtual Technology(VTx)`
+![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/VTx_1.jpg)
 #### 3. Open Main>Save Changes and Exit
+![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/VTx_2.jpg)
 #### 4. Choose Yes
+![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/VTx_3.jpg)
