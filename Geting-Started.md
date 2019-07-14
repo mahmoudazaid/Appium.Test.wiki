@@ -10,5 +10,5 @@ Now Let's start to build our framework, we will try to design the architecture p
 #### 5. Search for the following packages and install them
 * Appium.Webdriver
 ![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/Appium_Driver.png)
-#### 6. After installing `Appium.DrbFriver` the all depndancies chould be insstalled automatically 
+#### 6. After installing `Appium.WebDriver` the all depndancies chould be insstalled automatically 
 ![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/Appium_Dependancies.jpg)
