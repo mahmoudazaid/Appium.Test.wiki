@@ -17,6 +17,7 @@
 * [Create AVD](https://github.com/mahmoudazaid/Appium.Test/wiki/Setup-AVD)
 * [Install APK For Testing](https://github.com/mahmoudazaid/Appium.Test/wiki/Install-APK-For-Testing)
 ## Automation Framework
+[Getting Started](https://github.com/mahmoudazaid/Appium.Test/wiki/Getting-Started)
 
 ## Referances
 [References](https://github.com/mahmoudazaid/Appium.Test/wiki/References)
