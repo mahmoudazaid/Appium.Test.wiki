@@ -4,7 +4,6 @@
 * [Appium Concepts](https://github.com/mahmoudazaid/Appium.Test/wiki/Appium-Concepts)
 * [Appium Architecture](https://github.com/mahmoudazaid/Appium.Test/wiki/Appium-Architecture)
 ## Appium Prerequisites
-* [Appium Installation](https://github.com/mahmoudazaid/Appium.Test/wiki/Appium-Installation)
 * [Install Java JDK](https://github.com/mahmoudazaid/Appium.Test/wiki/Install-Java-JDK)
 * [Setup Java Environment Variable](https://github.com/mahmoudazaid/Appium.Test/wiki/Setup-Java-Environment-Variable)
 * [Install Android SDK ](https://github.com/mahmoudazaid/Appium.Test/wiki/Install-Android-SDK)
