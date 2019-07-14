@@ -3,7 +3,7 @@ For testing purposes, we need to install APK on our Virtual machine, here are so
 * https://apkpure.com
 
 After downloading APK now install it on your AVD
-1. Open your AVD "The same way we were mentioned [here](https://github.com/mahmoudazaid/Appium.Test/wiki/Setup-AVD)"
+1. Open your AVD "The same way we were mentioned [here](https://github.com/mahmoudazaid/Appium.Test/wiki/Setup-AVD#how-to-open-avd-from-cmd)"
 2. Open CMD
 3. Write `adb install Folder_Path/APK_Name.apk` <br/>
 ex: `adb install D:\AppiumTest\APKs\TeacherNotes.apk`
