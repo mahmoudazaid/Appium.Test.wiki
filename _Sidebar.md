@@ -17,6 +17,7 @@
 * [Install APK For Testing](https://github.com/mahmoudazaid/Appium.Test/wiki/Install-APK-For-Testing)
 ## Automation Framework
 * [Getting Started](https://github.com/mahmoudazaid/Appium.Test/wiki/Getting-Started)
+* [Desired Capabilities](https://github.com/mahmoudazaid/Appium.Test/wiki/Desired-Capabilities)
 
 ## Referances
 * [References](https://github.com/mahmoudazaid/Appium.Test/wiki/References)
