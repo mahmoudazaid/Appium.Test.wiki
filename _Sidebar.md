@@ -15,6 +15,7 @@
 * [Android Versions and API Levels](https://github.com/mahmoudazaid/Appium.Test/wiki/Android-Versions-and-API-Levels)
 * [Install Android SDK Packages](https://github.com/mahmoudazaid/Appium.Test/wiki/Install-Android-SDK-Packages)
 * [Create AVD](https://github.com/mahmoudazaid/Appium.Test/wiki/Setup-AVD)
+* [Install APK For Testing](https://github.com/mahmoudazaid/Appium.Test/wiki/Install-APK-For-Testing)
 ## Automation Framework
 
 ## Referances
