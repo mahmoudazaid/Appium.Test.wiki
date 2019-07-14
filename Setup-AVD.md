@@ -29,3 +29,8 @@ We need a virtual device to run our tests, in this lesson we will Setup the firs
 ![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/VTx_2.jpg)
 #### 4. Choose Yes
 ![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/VTx_3.jpg)
+
+## How to Open AVD from CMD
+1. Open CMD and navigate to emulator folder inside SDK ` cd C:\Users\mabuzaid\AppData\Local\Android\Sdk\emulator`
+2. Run `>emulator.exe -avd Device_Name`
+![](https://github.com/mahmoudazaid/Appium.Test/blob/master/Images/CMD_AVD.png)
