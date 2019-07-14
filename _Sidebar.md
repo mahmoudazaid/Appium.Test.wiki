@@ -20,4 +20,4 @@
 [Getting Started](https://github.com/mahmoudazaid/Appium.Test/wiki/Getting-Started)
 
 ## Referances
-[References](https://github.com/mahmoudazaid/Appium.Test/wiki/References)
+* [References](https://github.com/mahmoudazaid/Appium.Test/wiki/References)
